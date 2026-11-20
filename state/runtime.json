@@ -7,9 +7,10 @@
       "strategy_signature": "yahoo:GC=F:w200:u2:l-2"
     },
     "sp500": {
-      "bootstrapped": true,
-      "last_alert_event_date": "2026-04-08",
-      "last_alert_fingerprint": "sp500:^GSPC:2026-04-08:BUY:w200:u1:l-1",
+      "bootstrapped": false,
+      "last_alert_event": "SELL",
+      "last_alert_event_date": "2026-11-19",
+      "last_alert_fingerprint": "sp500:^GSPC:2026-11-19:SELL:w200:u1:l-1",
       "strategy_signature": "yahoo:^GSPC:w200:u1:l-1"
     },
     "world": {
