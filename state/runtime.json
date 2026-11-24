@@ -14,9 +14,10 @@
       "strategy_signature": "yahoo:^GSPC:w200:u1:l-1"
     },
     "world": {
-      "bootstrapped": true,
-      "last_alert_event_date": "2026-04-01",
-      "last_alert_fingerprint": "world:SWDA.L:2026-04-01:BUY:w200:u1:l-1",
+      "bootstrapped": false,
+      "last_alert_event": "SELL",
+      "last_alert_event_date": "2026-11-20",
+      "last_alert_fingerprint": "world:SWDA.L:2026-11-20:SELL:w200:u1:l-1",
       "strategy_signature": "yahoo:SWDA.L:w200:u1:l-1"
     }
   },
