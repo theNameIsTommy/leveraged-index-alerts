@@ -15,9 +15,9 @@
     },
     "world": {
       "bootstrapped": false,
-      "last_alert_event": "SELL",
-      "last_alert_event_date": "2026-11-20",
-      "last_alert_fingerprint": "world:SWDA.L:2026-11-20:SELL:w200:u1:l-1",
+      "last_alert_event": "BUY",
+      "last_alert_event_date": "2026-11-30",
+      "last_alert_fingerprint": "world:SWDA.L:2026-11-30:BUY:w200:u1:l-1",
       "strategy_signature": "yahoo:SWDA.L:w200:u1:l-1"
     }
   },
